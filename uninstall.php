@@ -1,4 +1,10 @@
 <?php
+/**
+ * Remove Elpino Chat options on uninstall.
+ *
+ * @package ElpinoChat
+ */
+
 if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) {
 	exit;
 }

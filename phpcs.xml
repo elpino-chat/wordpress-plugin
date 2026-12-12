@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<ruleset name="Elpino Chat">
+    <file>elpino-chat.php</file>
+    <file>uninstall.php</file>
+    <rule ref="WordPress"/>
+</ruleset>
