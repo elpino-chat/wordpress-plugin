@@ -33,3 +33,7 @@ The installable artifact is `dist/elpino-chat.zip`. ZIP files are attached to Gi
 Version 1.1.2 was submitted for review. Version 1.2.0 is a separate prerelease pending backend deployment, WooCommerce integration testing, and Plugin Check. Publishing here does not update the WordPress.org submission.
 
 See `readme.txt` for compatibility and release history. License: GPLv2 or later.
+
+## Coding standards
+
+Run `composer install` from the repository root, then `composer lint` to check both PHP files against the WordPress coding standards. Run `vendor/bin/phpcbf` to apply automatic fixes, review the diff and run the check again.
