@@ -1,0 +1,44 @@
+# Copyright (C) 2026 Elpino
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-12T19:44:11+00:00\n"
+"Project-Id-Version: Elpino Chat 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/elpino-chat\n"
+"X-Domain: elpino-chat\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: elpino-chat.php:5
+#: elpino-chat.php:95
+msgid "Elpino Chat"
+msgstr ""
+
+#. Description of the plugin
+#: elpino-chat.php:7
+msgid "Adds the Elpino AI chat widget to your site and, with WooCommerce, lets it answer order questions."
+msgstr ""
+
+#. Author of the plugin
+#: elpino-chat.php:15
+#: elpino-chat.php:96
+msgid "Elpino"
+msgstr ""
+
+#: elpino-chat.php:126
+msgid "Settings"
+msgstr ""
+
+#: elpino-chat.php:142
+msgid "This connect link has expired. Go back to Elpino Chat settings and try again."
+msgstr ""
+
+#: elpino-chat.php:156
+msgid "This link has expired. Go back and try again."
+msgstr ""

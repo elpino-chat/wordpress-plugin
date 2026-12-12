@@ -33,3 +33,13 @@ The installable artifact is `dist/elpino-chat.zip`. ZIP files are attached to Gi
 Version 1.1.2 was submitted for review. Version 1.2.0 is a separate prerelease pending backend deployment, WooCommerce integration testing, and Plugin Check. Publishing here does not update the WordPress.org submission.
 
 See `readme.txt` for compatibility and release history. License: GPLv2 or later.
+
+## Translations
+
+Open [the translation template](languages/elpino-chat.pot) in Poedit, create a translation for your locale and save it as `elpino-chat-LOCALE.po` (for example, `elpino-chat-fr_FR.po`). Compile the matching `.mo` file and put it in `wp-content/languages/plugins/` on a test site. Switch the administrator’s profile language to that locale and check the Elpino settings screen.
+
+After changing translatable strings, refresh the template from the repository root with WP-CLI:
+
+```sh
+wp i18n make-pot . languages/elpino-chat.pot --slug=elpino-chat --domain=elpino-chat
+```
